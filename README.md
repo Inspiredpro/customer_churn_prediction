@@ -61,17 +61,6 @@ streamlit run app.py
 
 ---
 
-## ☁️ Deploy the App (Free)
-
-**Streamlit Community Cloud** (recommended):
-1. Push this repo to GitHub
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Connect your repo → select `app.py` → Deploy
-
-Live in under 2 minutes, free forever.
-
----
-
 ## 🛠️ Tech Stack
 
 `Python` · `Pandas` · `Scikit-learn` · `XGBoost` · `Matplotlib` · `Seaborn` · `Streamlit`
